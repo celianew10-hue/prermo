@@ -1,0 +1,131 @@
+#parent{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    top: 0;
+    left: 0;
+    background-color: white;
+}
+#child{
+    position: absolute;
+    height: 100%;
+    width: 60%;
+    top: 0;
+    left: 0;
+    background-image: url(images/premiumbank\ background.jpg);
+    background-size: cover;
+}
+.one{
+    position: absolute;
+    margin-top: 13%;
+    height: 40%;
+    margin-left: 3%;
+}
+.two{
+    position: absolute;
+    margin-top: 53%;
+    margin-left: 3%;
+    color: white;
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.three{
+    position: absolute;
+    margin-top: 60%;
+    margin-left: 3%;
+    color: rgb(182, 182, 182);
+    font-size: 23px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.four{
+    position: absolute;
+    margin-top: 3%;
+    margin-left: 65%;
+    height: 18%;
+}
+.five{
+    position: absolute;
+    margin-left: 75%;
+    margin-top: 15%;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+}
+.six{
+    position: absolute;
+    margin-top: 18%;
+    margin-left: 69%;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    color: rgb(76, 75, 75);
+}
+.seven{
+    position: absolute;
+    margin-left: 65%;
+    margin-top: 21%;
+    width: 30%;
+    padding: 9px;
+    background-color: rgb(207, 207, 207);
+    border:1px solid silver;
+    outline: none;
+}
+#username::placeholder{
+    color: rgb(26, 26, 26);
+}
+.eight{
+    position: absolute;
+    margin-left: 65%;
+    margin-top: 25%;
+    width: 30%;
+    padding: 9px;
+    background-color: rgb(207, 207, 207);
+    border:1px solid silver;
+    outline: none;
+}
+#id::placeholder{
+    color: rgb(26, 26, 26);
+}
+.nine{
+     position: absolute;
+    margin-left: 65%;
+    margin-top: 29%;
+    width: 30%;
+    padding: 9px;
+    background-color: rgb(207, 207, 207);
+    border:1px solid silver;
+    outline: none;
+}
+#password::placeholder{
+    color: rgb(26, 26, 26);
+}
+.ten{
+     position: absolute;
+    margin-left: 65%;
+    margin-top: 33%;
+    width: 30%;
+    padding: 9px;
+    background-color: rgb(207, 207, 207);
+    border:1px solid silver;
+    outline: none;
+}
+#otp::placeholder{
+    color: rgb(26, 26, 26);
+}
+.eleven{
+    position: absolute;
+    margin-left: 65%;
+    margin-top: 37%;
+    width: 32%;
+    padding: 9px;
+    background-color: red;
+    border-style: none;
+    color: white;
+    border-radius: 3px;
+}
+.twelve{
+    position: absolute;
+    margin-top: 41%;
+    margin-left: 65%;
+    text-decoration: none;
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+}
